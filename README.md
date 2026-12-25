@@ -1,12 +1,11 @@
 # Sync Todoist with Notion Database
 
-Sync a notion database with todoist.  
-This project is work in progress. 
+> [!WARNING]
+> This project is no longer maintained and has been archived.
+> It was never finished (see the ToDo list below) and has not been updated since 2022,
+> so it may not work with the current Notion and Todoist APIs.
 
-## Important Update
-
-This project is stale and i have no time to continue this at the moment!
-I am sorry.
+Sync a notion database with todoist.
 
 
 ## ToDo
